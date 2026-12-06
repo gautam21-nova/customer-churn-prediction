@@ -1,4 +1,4 @@
-# Customer Churn Prediction & Retention Analytics
+# Customer Churn Prediction
 
 An end-to-end machine learning project that analyzes customer behavior, identifies key drivers of attrition, and predicts which customers are at high risk of churning so businesses can take proactive retention actions.
 
@@ -17,7 +17,7 @@ Acquiring a new customer costs significantly more than retaining an existing one
 ## Key Objectives
 1. **Data Cleaning & Preprocessing:** Handle missing values, encode categorical features, scale numerical attributes, and address class imbalance.
 2. **Exploratory Data Analysis (EDA):** Visualize churn patterns across customer tenure, contract types, monthly charges, and service usage.
-3. **Predictive Modeling & Evaluation:** Train and benchmark multiple classifiers (Logistic Regression, Random Forest, XGBoost) using Recall, F1-Score, and ROC-AUC.
+3. **Predictive Modeling & Evaluation:** Train and benchmark multiple classifiers (Logistic Regression, Random Forest, XGBoost)
 4. **Actionable Visualization:** Translate feature importance and model predictions into clear visual insights for business decision-making.
 
 ## Tech Stack
